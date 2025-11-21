@@ -1,0 +1,45 @@
+div{
+    text-align: center;
+    height: 300px;
+    width: 500px;
+    border-radius: 10px;
+    background-color: black;
+    color: white;
+    margin-top: 200px;
+    margin-left: 400px;
+    display: flex;
+    flex-direction: column;
+    cursor: pointer;
+}
+
+div:hover{
+    box-shadow: 0 0 10px 5px yellow;
+}
+
+body{
+    background-color: peachpuff;
+}
+
+button{
+    height: 40px;
+    width: 80px;
+    border-radius: 10px;
+    margin-left: 210px;
+    margin-top: 20px;
+    background-color: white;
+    color: black;
+    font-weight: bold;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+button:active{
+    background-color: black;
+    color: white;
+}
+
+p:hover{
+    transition: all;
+    scale: 1.5;
+    transition-duration: 3ms;
+}
